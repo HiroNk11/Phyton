@@ -1,5 +1,7 @@
 # Ejercicios de Python
 
+[English](README.en.md) · [Español](README.md)
+
 Ejercicios de Python sobre archivos CSV, programación orientada a objetos, consultas sobre colecciones y pruebas con unittest. Los ejemplos usan la biblioteca estándar y se ejecutan por separado.
 
 ## Estructura
@@ -58,4 +60,3 @@ python scripts/run_tests.py
 ## Requisitos
 
 Los ejemplos usan solo la libreria estandar de Python. No hace falta instalar paquetes externos.
-
